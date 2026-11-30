@@ -31,7 +31,7 @@ jobs:
         run: |
           if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
             git fetch -q origin bot-state
-            for f in posted approvals users stats anon anon_active; do
+            for f in posted approvals users stats anon anon_active msgs; do
               git show origin/bot-state:$f.json > $f.json 2>/dev/null || rm -f $f.json
             done
           fi
@@ -41,12 +41,11 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           GH_TOKEN: ${{ github.token }}
-          SITE_URL: https://superior-grindset.github.io
         run: |
           save_state() {
             (
               rm -rf /tmp/st && mkdir /tmp/st && cd /tmp/st
-              for f in posted approvals users stats anon anon_active; do
+              for f in posted approvals users stats anon anon_active msgs; do
                 [ -f "$GITHUB_WORKSPACE/$f.json" ] && cp "$GITHUB_WORKSPACE/$f.json" .
               done
               h=$(cat *.json 2>/dev/null | md5sum | cut -d' ' -f1)
