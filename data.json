@@ -190,6 +190,83 @@
    "body": "Bilakni (kist) kuchaytiradi. Tirsak tanada qotib tursin, faqat bilak bukilsin. Har yondashuvda 20 takror, sekin va nazorat bilan, pastda bilakni to'liq yozing."
   },
   {
+   "id": "p-legs-1",
+   "muscle": "legs",
+   "source": "premium",
+   "name": "Oyoq cho'zish",
+   "video": "https://superior-grindset.github.io/oyoq-chozish.mp4",
+   "sets": "5",
+   "reps": "15",
+   "rest": "",
+   "body": "Tizza trenajer o'qi bilan bir chiziqda, orqa suyanchiqqa tegib tursin. Yuqorida son mushagini 1 soniya qisib ushlang, pastga sekin tushiring. Tepki bilan ko'tarmang."
+  },
+  {
+   "id": "p-legs-2",
+   "muscle": "legs",
+   "source": "premium",
+   "name": "Skvat",
+   "video": "https://superior-grindset.github.io/skvat.mp4",
+   "sets": "4",
+   "reps": "12-15 · 10-12 · 8-10 · 6-8",
+   "rest": "",
+   "body": "Tizza oyoq uchlari tomonga qarasin, ichkariga yiqilmasin. Orqa to'g'ri, ko'krak ochiq, sonlar parallelgacha yoki biroz pastroq tushing. Tovon yerdan uzilmasin, ko'tarilganda tizzani to'liq qulflamang."
+  },
+  {
+   "id": "p-legs-3",
+   "muscle": "legs",
+   "source": "premium",
+   "name": "Oyoq press",
+   "video": "https://superior-grindset.github.io/oyoq-press.mp4",
+   "sets": "4",
+   "reps": "12-15 · 10-12 · 8-10 · 6-8",
+   "rest": "",
+   "body": "Bel va dumba o'rindiqqa mahkam tegib tursin, pastda dumba ko'tarilib ketmasin. Tizzani ichkariga olmang, yuqorida to'liq yozmang (tizzani qulflamang). Tushishda sekin, ko'tarilishda kuch bilan."
+  },
+  {
+   "id": "p-legs-4",
+   "muscle": "legs",
+   "source": "premium",
+   "name": "Gantel lanj",
+   "video": "https://superior-grindset.github.io/gantel-lanj.mp4",
+   "sets": "4",
+   "reps": "12-15 · 10-12 · 8-10 · 6-8",
+   "rest": "",
+   "body": "Qadam o'rtacha uzun, gavda tik, ko'z oldinga. Old oyoq tizzasi oyoq uchidan oshib ketmasin, orqa tizza yerga yengil tegsin. Gantellarni yon tomonda barqaror ushlang."
+  },
+  {
+   "id": "p-legs-5",
+   "muscle": "legs",
+   "source": "premium",
+   "name": "Oyoq bukish",
+   "video": "https://superior-grindset.github.io/oyoq-bukish.mp4",
+   "sets": "4",
+   "reps": "12-15 · 10-12 · 8-10 · 6-8",
+   "rest": "",
+   "body": "Chanoq skameykaga bosilgan bo'lsin, belni egmang. Tovonni dumbaga qarab torting, yuqorida 1 soniya ushlang, pastga 2-3 soniyada tushiring."
+  },
+  {
+   "id": "p-legs-6",
+   "muscle": "legs",
+   "source": "premium",
+   "name": "Ichki son",
+   "video": "https://superior-grindset.github.io/ichki-son.mp4",
+   "sets": "3",
+   "reps": "20",
+   "rest": "",
+   "body": "Orqa suyanchiqqa yaslaning, harakatni sekin va nazorat bilan bajaring. Vaznni shunday tanlangki, 20 takrorni texnikani buzmasdan bajara oling."
+  },
+  {
+   "id": "p-legs-7",
+   "muscle": "legs",
+   "source": "premium",
+   "name": "Boldir",
+   "video": "https://superior-grindset.github.io/boldir.mp4",
+   "sets": "3",
+   "reps": "20",
+   "rest": "",
+   "body": "Oyoq uchida to'liq ko'tarilib, tepada 1 soniya ushlang, pastda tovonni to'liq tushiring. Tizza biroz bukilgan va qimirlamasin, tebranmang."
+  },
+  {
    "id": "back",
    "muscle": "back",
    "name": "Orqa (qanot) mashqlari",
@@ -1360,6 +1437,56 @@
    "caption": "💪 <b>Qanot va bitseps kunidan keyin: pump</b>\n\nBugungi mashqlar tugagach olingan kadr. Pump mashqdan keyin 1-2 soat turadi, haqiqiy natija esa har kungi izchillikda.\n\nHar kuni 1% yaxshilanamiz 🦾",
    "tg": "Qanot va bitseps kunidan keyin: pump\n\nBugungi mashqlar tugagach olingan kadr. Pump mashqdan keyin 1-2 soat turadi, haqiqiy natija esa har kungi izchillikda.\n\nHar kuni 1% yaxshilanamiz 🦾",
    "body": "Bugungi mashqlar tugagach olingan kadr. Pump mashqdan keyin 1-2 soat turadi, haqiqiy natija esa har kungi izchillikda.\n\nHar kuni 1% yaxshilanamiz"
+  },
+  {
+   "id": "kamar1",
+   "cat": "trening",
+   "date": "2026-11-30",
+   "time": "15:00",
+   "auto": true,
+   "title": "Kamar bilan ishlash: qachon va qanday",
+   "stat": "1%",
+   "stat_note": "har kuni yaxshilanamiz",
+   "img": "kamar1.jpg",
+   "caption": "🥋 <b>Kamar bilan ishlash: qachon va qanday</b>\n\nKamar belni almashtirmaydi, u qorin bosimini oshirib, umurtqani og'ir yondashuvda qo'llab turadi.\n\n<b>Qachon taqiladi:</b> skvat, o'lik tortish, siqib turish kabi og'ir ishchi yondashuvlarda, ayniqsa 12 takrordan past yoki maksimalga yaqin vaznlarda.\n\n<b>Qachon kerak emas:</b> qizdirish, yengil yondashuvlar va izolyatsiya mashqlari.\n\n<b>Qanday taqiladi:</b> kindik atrofida, qattiq, lekin nafasga xalaqit bermaydigan qilib. Harakatdan oldin qorin bilan chuqur nafas oling, qornni kamarga qarshi \"to'ldiring\", keyin bajaring.\n\n<b>Eslatma:</b> doim kamarga tayanmang, qorin va bel mushaklarini alohida kuchaytirib boring.\n\nHar kuni 1% yaxshilanamiz 🦾",
+   "tg": "Kamar bilan ishlash: qachon va qanday\n\nKamar belni almashtirmaydi, u qorin bosimini oshirib, umurtqani og'ir yondashuvda qo'llab turadi.\n\nQachon taqiladi: skvat, o'lik tortish, siqib turish kabi og'ir ishchi yondashuvlarda, ayniqsa 12 takrordan past yoki maksimalga yaqin vaznlarda.\n\nQachon kerak emas: qizdirish, yengil yondashuvlar va izolyatsiya mashqlari.\n\nQanday taqiladi: kindik atrofida, qattiq, lekin nafasga xalaqit bermaydigan qilib. Harakatdan oldin qorin bilan chuqur nafas oling, qornni kamarga qarshi \"to'ldiring\", keyin bajaring.\n\nEslatma: doim kamarga tayanmang, qorin va bel mushaklarini alohida kuchaytirib boring.\n\nHar kuni 1% yaxshilanamiz 🦾",
+   "body": "Kamar belni almashtirmaydi, u qorin bosimini oshirib, umurtqani og'ir yondashuvda qo'llab turadi.\n\nQachon taqiladi: skvat, o'lik tortish, siqib turish kabi og'ir ishchi yondashuvlarda, ayniqsa 12 takrordan past yoki maksimalga yaqin vaznlarda.\n\nQachon kerak emas: qizdirish, yengil yondashuvlar va izolyatsiya mashqlari.\n\nQanday taqiladi: kindik atrofida, qattiq, lekin nafasga xalaqit bermaydigan qilib. Harakatdan oldin qorin bilan chuqur nafas oling, qornni kamarga qarshi \"to'ldiring\", keyin bajaring.\n\nEslatma: doim kamarga tayanmang, qorin va bel mushaklarini alohida kuchaytirib boring.\n\nHar kuni 1% yaxshilanamiz"
+  },
+  {
+   "id": "zal3",
+   "cat": "trening",
+   "date": "2026-11-30",
+   "time": "17:00",
+   "auto": true,
+   "title": "Zaldan to'g'ri texnika bilan mashqlar: oyoq",
+   "stat": "1%",
+   "stat_note": "har kuni yaxshilanamiz",
+   "tg": "🎥 ZALDAN TO'G'RI TEXNIKA BILAN MASHQLAR: OYOQ\n\nOyoq kuni: eng katta mushaklar ishlaydi, shuning uchun texnika ayniqsa muhim. Skvatda tizzani ichkariga yiqitmang va tovonni yerdan uzmang, pressda esa dumbani o'rindiqdan ko'tarmang.\n\nHar mashq alohida video, texnikasi bilan. Saqlab qo'ying, zalga olib chiqing.\n\nOg'ir yondashuvlarda kamar taqing, yengillarida kerak emas (batafsil oldingi postda).\n\nHar kuni 1% yaxshilanamiz 🦾",
+   "body": "Oyoq kuni: eng katta mushaklar ishlaydi, shuning uchun texnika ayniqsa muhim. Skvatda tizzani ichkariga yiqitmang va tovonni yerdan uzmang, pressda esa dumbani o'rindiqdan ko'tarmang.\n\nHar mashq alohida video, texnikasi bilan. Saqlab qo'ying, zalga olib chiqing.\n\nHar kuni 1% yaxshilanamiz",
+   "albums": [
+    {
+     "title": "Leg day (oyoq)",
+     "ids": [
+      "p-legs-1",
+      "p-legs-2",
+      "p-legs-3",
+      "p-legs-4",
+      "p-legs-5",
+      "p-legs-6",
+      "p-legs-7"
+     ],
+     "lines": [
+      "1. Oyoq cho'zish: 5 yondashuv × 15 takror",
+      "2. Skvat: 4 yondashuv",
+      "3. Oyoq press: 4 yondashuv",
+      "4. Gantel lanj: 4 yondashuv",
+      "5. Oyoq bukish: 4 yondashuv",
+      "6. Ichki son: 3 yondashuv × 20 takror",
+      "7. Boldir: 3 yondashuv × 20 takror"
+     ],
+     "note": "2-5 mashqlar: 12-15 → 10-12 → 8-10 → 6-8 takror. Vazn har yondashuvda oshadi, takror kamayadi."
+    }
+   ]
   }
  ],
  "toc": [
@@ -1534,6 +1661,10 @@
     {
      "t": "Qanot, bitseps va kist: to'g'ri texnika",
      "post": "zal2"
+    },
+    {
+     "t": "Oyoq: to'g'ri texnika",
+     "post": "zal3"
     }
    ]
   }
