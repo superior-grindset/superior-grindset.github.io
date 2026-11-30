@@ -76,7 +76,7 @@ if not TOKEN:
 
 CHANNEL_URL = "https://t.me/superior_grindset"
 CHANNEL_ID = os.getenv("CHANNEL_ID", "@superior_grindset").strip()
-SITE_URL = os.getenv("SITE_URL", "").strip()
+SITE_URL = os.getenv("SITE_URL", "").strip() or "https://superior-grindset.github.io"
 OWNER_IDS = {1015734340}
 
 TZ = timezone(timedelta(hours=5))   # Toshkent (yozgi vaqt yo'q)
