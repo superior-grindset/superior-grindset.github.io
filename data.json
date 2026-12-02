@@ -267,6 +267,72 @@
    "body": "Oyoq uchida to'liq ko'tarilib, tepada 1 soniya ushlang, pastda tovonni to'liq tushiring. Tizza biroz bukilgan va qimirlamasin, tebranmang."
   },
   {
+   "id": "p-shoulders-1",
+   "muscle": "shoulders",
+   "source": "premium",
+   "name": "Gantel press",
+   "video": "https://superior-grindset.github.io/yelka-press.mp4",
+   "sets": "5",
+   "reps": "",
+   "rest": "",
+   "body": "Egilgan o'rindiqqa orqangizni mahkam yaslang. Gantellarni yelka balandligidan tepaga itaring, tepada tirsaklarni to'liq qulflamang. Pastga sekin, yelka chizig'igacha tushiring. Beldan egilmang."
+  },
+  {
+   "id": "p-shoulders-2",
+   "muscle": "shoulders",
+   "source": "premium",
+   "name": "Gantel yon ko'tarish",
+   "video": "https://superior-grindset.github.io/yelka-yon.mp4",
+   "sets": "3",
+   "reps": "",
+   "rest": "",
+   "body": "Tik turing, tirsaklar biroz bukilgan. Gantellarni yon tomonga yelka balandligigacha ko'taring, undan baland emas. Tepki bermang, pastga sekin tushiring."
+  },
+  {
+   "id": "p-shoulders-3",
+   "muscle": "shoulders",
+   "source": "premium",
+   "name": "Gantel old ko'tarish",
+   "video": "https://superior-grindset.github.io/yelka-old.mp4",
+   "sets": "3",
+   "reps": "",
+   "rest": "",
+   "body": "Gavda tik, gantelni oldinga yelka balandligigacha ko'taring. Belni egmang va tanani tebratmang. Pastga nazorat bilan tushiring."
+  },
+  {
+   "id": "p-shoulders-4",
+   "muscle": "shoulders",
+   "source": "premium",
+   "name": "Trenajer: yon delta",
+   "video": "https://superior-grindset.github.io/yelka-tyon.mp4",
+   "sets": "3",
+   "reps": "",
+   "rest": "",
+   "body": "Orqa suyanchiqqa tegib o'tiring, tirsaklar yostiqchaga tiralib tursin. Tirsaklarni yon tomonga yelka balandligigacha ko'taring, yelkani quloqqa qisib yubormang. Pastga sekin qayting."
+  },
+  {
+   "id": "p-shoulders-5",
+   "muscle": "shoulders",
+   "source": "premium",
+   "name": "Orqa delta (trenajer)",
+   "video": "https://superior-grindset.github.io/yelka-orqa.mp4",
+   "sets": "3",
+   "reps": "",
+   "rest": "",
+   "body": "Ko'krakni yostiqqa tegizib o'tiring, qo'llar yelka balandligida. Qo'llarni orqaga torting, kuraklarni sekin qisib, 1 soniya ushlang. Tirsak bukilmasin, oldinga qaytishda sekin."
+  },
+  {
+   "id": "p-shoulders-6",
+   "muscle": "shoulders",
+   "source": "premium",
+   "name": "Shrags (gantel)",
+   "video": "https://superior-grindset.github.io/yelka-shrags.mp4",
+   "sets": "3",
+   "reps": "",
+   "rest": "",
+   "body": "Gantellar yon tomonda, qo'llar to'g'ri. Yelkalarni to'g'ri yuqoriga quloqqa qarab ko'taring, tepada 1 soniya ushlang. Yelkani aylantirmang, boshni oldinga cho'zmang."
+  },
+  {
    "id": "back",
    "muscle": "back",
    "name": "Orqa (qanot) mashqlari",
@@ -1487,6 +1553,40 @@
      "note": "2-5 mashqlar: 12-15 → 10-12 → 8-10 → 6-8 takror. Vazn har yondashuvda oshadi, takror kamayadi."
     }
    ]
+  },
+  {
+   "id": "zal4",
+   "cat": "trening",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "auto": true,
+   "title": "Zaldan to'g'ri texnika bilan mashqlar: yelka",
+   "stat": "1%",
+   "stat_note": "har kuni yaxshilanamiz",
+   "tg": "🎥 ZALDAN TO'G'RI TEXNIKA BILAN MASHQLAR: YELKA\n\nYelka kuni: yelka uch qismdan iborat (old, yon va orqa delta), shuning uchun har birini alohida ishlaymiz. Tebranmang, vaznni texnikani buzmaydigan qilib tanlang.\n\nHar mashq alohida video, texnikasi bilan. Saqlab qo'ying, zalga olib chiqing.\n\nHar kuni 1% yaxshilanamiz 🦾",
+   "body": "Yelka kuni: yelka uch qismdan iborat (old, yon va orqa delta), shuning uchun har birini alohida ishlaymiz. Tebranmang, vaznni texnikani buzmaydigan qilib tanlang.\n\nHar mashq alohida video, texnikasi bilan. Saqlab qo'ying, zalga olib chiqing.\n\nHar kuni 1% yaxshilanamiz",
+   "albums": [
+    {
+     "title": "Shoulder day (yelka)",
+     "ids": [
+      "p-shoulders-1",
+      "p-shoulders-2",
+      "p-shoulders-3",
+      "p-shoulders-4",
+      "p-shoulders-5",
+      "p-shoulders-6"
+     ],
+     "lines": [
+      "1. Gantel press: 5 yondashuv",
+      "2. Gantel yon ko'tarish: 3 yondashuv",
+      "3. Gantel old ko'tarish: 3 yondashuv",
+      "4. Trenajer: yon delta: 3 yondashuv",
+      "5. Orqa delta (trenajer): 3 yondashuv",
+      "6. Shrags (gantel): 3 yondashuv"
+     ],
+     "note": "Birinchi mashq 5, qolganlari 3 yondashuv. Vazn texnikani buzmaydigan bo'lsin."
+    }
+   ]
   }
  ],
  "toc": [
@@ -1665,6 +1765,14 @@
     {
      "t": "Oyoq: to'g'ri texnika",
      "post": "zal3"
+    },
+    {
+     "t": "Kamar bilan ishlash: qachon va qanday",
+     "post": "kamar1"
+    },
+    {
+     "t": "Yelka: to'g'ri texnika",
+     "post": "zal4"
     }
    ]
   }
