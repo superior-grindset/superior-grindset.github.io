@@ -1256,6 +1256,9 @@ async def preview(message: Message, command: CommandObject):
     p = await find_post(message, command)
     if p:
         await send_post(message.chat.id, p)
+        if p.get("albums"):
+            await message.answer("🎬 Videolar (faqat sizga, kanalga chiqmaydi):")
+            await send_post_videos(message.chat.id, p)
 
 
 @dp.message(Command("videolar"))
