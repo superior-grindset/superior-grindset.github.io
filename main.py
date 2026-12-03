@@ -128,7 +128,7 @@ TRAINING = {
 MUSCLE_TITLE = {v[0]: v[1] for v in TRAINING.values()}
 
 SOURCES = [
-    ("trainer", "🎓 Trener videolari", "YouTube'dagi tajribali trenerlardan to'g'ri texnika."),
+    ("trainer", "🎓 Professionallar videolari", "YouTube'dagi professionallardan to'g'ri texnika."),
     ("premium", "💎 Premium zal", "Mening mashg'ulotlarim — zamonaviy jihozlar bilan."),
     ("gym", "🏋️ Oddiy zal", "Mening mashg'ulotlarim — oddiy zalda, hamma uchun."),
 ]
@@ -1191,7 +1191,7 @@ async def videos(call: CallbackQuery):
             continue
         lines = [f"🎥 {e.get('name', 'Video')}"]
         if e.get("author"):
-            lines.append(f"👤 Trener: {e['author']}")
+            lines.append(f"👤 Professional: {e['author']}")
         if e.get("sets") or e.get("reps"):
             lines.append(f"🔁 {e.get('sets') or '?'} × {e.get('reps') or '?'}" + (f" · dam {e['rest']}" if e.get("rest") else ""))
         lines.append(e.get("video", ""))
