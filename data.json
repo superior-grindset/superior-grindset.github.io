@@ -1457,6 +1457,20 @@
      "note": "Birinchi mashq 5, qolganlari 3 yondashuv. Vazn texnikani buzmaydigan bo'lsin."
     }
    ]
+  },
+  {
+   "id": "suzish1",
+   "cat": "trening",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "auto": true,
+   "title": "Sovuq suvda cho'milish: foyda va xavf",
+   "stat": "1%",
+   "stat_note": "har kuni yaxshilanamiz",
+   "img": "suzish1.jpg",
+   "caption": "🧊 <b>Sovuq suvda cho'milish: foyda va xavf</b>\n\nOyoq mashqidan keyin oqar suvli anhorda cho'mildim. Birinchi marta bo'lgani uchun tajribali kishilar haftasiga <b>ko'pi bilan 2–3 marta</b> qilishni maslahat berishdi.\n\n<b>✅ Foydasi:</b>\n• Chiniqish: tana sovuqqa o'rganadi\n• Immunitet: shamollashga chidamni oshirishi mumkin\n• Tetiklik va kayfiyat ko'tariladi\n• Stressga chidam, qon aylanishi, mushak og'rig'i kamayishi\n\n<b>⚠️ Ehtiyot bo'ling:</b>\n• Kuchli oqimda suzmang, yolg'iz cho'milmang\n• Birinchi marta 1–2 daqiqa, undan ortiq emas\n• Yurak va bosim muammosi bo'lsa, avval shifokorga ko'rining\n• Kuch mashqidan keyin tez-tez kirish mushak o'sishini sekinlashtirishi mumkin\n\nChiqqach tez quriting, issiq kiyining, issiq ichimlik iching.\n\nHar kuni 1% yaxshilanamiz 🦾",
+   "tg": "🧊 Sovuq suvda cho'milish: foyda va xavf\n\nOyoq mashqidan keyin oqar suvli anhorda cho'mildim. Birinchi marta bo'lgani uchun tajribali kishilar haftasiga ko'pi bilan 2–3 marta qilishni maslahat berishdi.\n\n✅ Foydasi:\n• Chiniqish: tana sovuqqa o'rganadi\n• Immunitet: shamollashga chidamni oshirishi mumkin\n• Tetiklik va kayfiyat ko'tariladi\n• Stressga chidam, qon aylanishi, mushak og'rig'i kamayishi\n\n⚠️ Ehtiyot bo'ling:\n• Kuchli oqimda suzmang, yolg'iz cho'milmang\n• Birinchi marta 1–2 daqiqa, undan ortiq emas\n• Yurak va bosim muammosi bo'lsa, avval shifokorga ko'rining\n• Kuch mashqidan keyin tez-tez kirish mushak o'sishini sekinlashtirishi mumkin\n\nChiqqach tez quriting, issiq kiyining, issiq ichimlik iching.\n\nHar kuni 1% yaxshilanamiz 🦾",
+   "body": "Oyoq mashqidan keyin oqar suvli anhorda cho'mildim. Birinchi marta bo'lgani uchun tajribali kishilar haftasiga ko'pi bilan 2–3 marta qilishni maslahat berishdi.\n\n✅ Foydasi:\n• Chiniqish: tana sovuqqa o'rganadi\n• Immunitet: shamollashga chidamni oshirishi mumkin\n• Tetiklik va kayfiyat ko'tariladi\n• Stressga chidam, qon aylanishi, mushak og'rig'i kamayishi\n\n⚠️ Ehtiyot bo'ling:\n• Kuchli oqimda suzmang, yolg'iz cho'milmang\n• Birinchi marta 1–2 daqiqa, undan ortiq emas\n• Yurak va bosim muammosi bo'lsa, avval shifokorga ko'rining\n• Kuch mashqidan keyin tez-tez kirish mushak o'sishini sekinlashtirishi mumkin\n\nChiqqach tez quriting, issiq kiyining, issiq ichimlik iching.\n\nHar kuni 1% yaxshilanamiz"
   }
  ],
  "toc": [
@@ -1584,6 +1598,10 @@
     {
      "t": "Stress va tiklanish",
      "post": "stress"
+    },
+    {
+     "t": "Sovuq suvda cho'milish: foyda va xavf",
+     "post": "suzish1"
     }
    ]
   },
